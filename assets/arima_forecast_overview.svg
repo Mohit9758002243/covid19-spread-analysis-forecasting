@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" width="760" height="340">
+  <rect width="760" height="340" rx="16" fill="#0b0f17"/>
+  <rect x="1" y="1" width="758" height="338" rx="15" fill="none" stroke="#1e293b"/>
+  <text x="32" y="42" fill="#f8fafc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="18" font-weight="700">ARIMA(2,1,2) 30-Day Forecast &amp; 95% Confidence Interval (Illustrative)</text>
+  <text x="32" y="64" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="12">6,710 daily records · 10 Indian states · MAPE improved from 30%+ to 8–12%</text>
+
+  <!-- Grid lines -->
+  <line x1="56" y1="100" x2="716" y2="100" stroke="#1e293b" stroke-dasharray="4 4"/>
+  <line x1="56" y1="150" x2="716" y2="150" stroke="#1e293b" stroke-dasharray="4 4"/>
+  <line x1="56" y1="200" x2="716" y2="200" stroke="#1e293b" stroke-dasharray="4 4"/>
+  <line x1="56" y1="250" x2="716" y2="250" stroke="#1e293b"/>
+
+  <!-- 95% CI Band -->
+  <polygon points="480,175 540,152 600,132 660,118 712,106 712,188 660,192 600,198 540,206 480,210" fill="rgba(34,211,238,0.16)"/>
+
+  <!-- Observed History -->
+  <polyline fill="none" stroke="#94a3b8" stroke-width="2.5" points="60,224 120,210 180,218 240,190 300,172 360,185 420,164 480,192"/>
+
+  <!-- ARIMA Forecast -->
+  <polyline fill="none" stroke="#22d3ee" stroke-width="3" points="480,192 540,179 600,165 660,155 712,147"/>
+  <circle cx="480" cy="192" r="4.5" fill="#f8fafc"/>
+  <circle cx="712" cy="147" r="4.5" fill="#22d3ee"/>
+
+  <!-- Legend / Metrics -->
+  <rect x="32" y="274" width="160" height="44" rx="10" fill="#111827" stroke="#1e293b"/>
+  <text x="46" y="294" fill="#22d3ee" font-family="ui-monospace, monospace" font-size="13" font-weight="700">8–12% MAPE</text>
+  <text x="46" y="310" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">From 30%+ baseline</text>
+
+  <rect x="206" y="274" width="160" height="44" rx="10" fill="#111827" stroke="#1e293b"/>
+  <text x="220" y="294" fill="#f8fafc" font-family="ui-monospace, monospace" font-size="13" font-weight="700">2.6x Severity</text>
+  <text x="220" y="310" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">Wave 2 vs Wave 1</text>
+
+  <rect x="380" y="274" width="160" height="44" rx="10" fill="#111827" stroke="#1e293b"/>
+  <text x="394" y="294" fill="#f8fafc" font-family="ui-monospace, monospace" font-size="13" font-weight="700">1.72% CFR</text>
+  <text x="394" y="310" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">Verified Case Fatality</text>
+
+  <rect x="554" y="274" width="174" height="44" rx="10" fill="#111827" stroke="#1e293b"/>
+  <text x="568" y="294" fill="#8b5cf6" font-family="ui-monospace, monospace" font-size="13" font-weight="700">ADF p &lt; 0.001</text>
+  <text x="568" y="310" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">After d=1 differencing</text>
+</svg>
